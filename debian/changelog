@@ -1,3 +1,9 @@
+resource-agents (1:4.16.0-3+deb13u2) trixie; urgency=medium
+
+  * debian/patches: fix bash syntax error (Closes: #1133386)
+
+ -- Valentin Vidic <vvidic@debian.org>  Sun, 10 May 2026 10:17:59 +0200
+
 resource-agents (1:4.16.0-3+deb13u1) trixie; urgency=medium
 
   * debian/patches: fix to avoid duplicate route issues (Closes: #1109925)

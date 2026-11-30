@@ -7,3 +7,4 @@ gitignore.patch
 reproducible.patch
 var-run.patch
 duplicate-route.patch
+bash-syntax-error.patch
